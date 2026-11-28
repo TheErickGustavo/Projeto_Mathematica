@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="371.775484pt" height="189.36pt" viewBox="0 0 371.775484 189.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-26T20:17:17.718217</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 189.36 
+L 371.775484 189.36 
+L 371.775484 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 38.345806 140.283871 
+L 145.649032 140.283871 
+L 91.997419 49.076129 
+z
+" clip-path="url(#p378362900e)" style="fill: #ffffff; stroke: #245b9e; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 226.126452 140.283871 
+L 333.429677 140.283871 
+L 279.778065 49.076129 
+z
+" clip-path="url(#p378362900e)" style="fill: #d8efe8; stroke: #245b9e; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m24484dc731" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #202833"/>
+    </defs>
+    <g clip-path="url(#p378362900e)">
+     <use xlink:href="#m24484dc731" x="38.345806" y="140.283871" style="fill: #202833; stroke: #202833"/>
+     <use xlink:href="#m24484dc731" x="145.649032" y="140.283871" style="fill: #202833; stroke: #202833"/>
+     <use xlink:href="#m24484dc731" x="91.997419" y="49.076129" style="fill: #202833; stroke: #202833"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="91.997419" y="161.744516" transform="rotate(-0 91.997419 161.744516)">Sem face: dimensão 1</text>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#p378362900e)">
+     <use xlink:href="#m24484dc731" x="226.126452" y="140.283871" style="fill: #202833; stroke: #202833"/>
+     <use xlink:href="#m24484dc731" x="333.429677" y="140.283871" style="fill: #202833; stroke: #202833"/>
+     <use xlink:href="#m24484dc731" x="279.778065" y="49.076129" style="fill: #202833; stroke: #202833"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="279.778065" y="161.744516" transform="rotate(-0 279.778065 161.744516)">Com face: dimensão 0</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p378362900e">
+   <rect x="11.52" y="11.52" width="348.735484" height="166.32"/>
+  </clipPath>
+ </defs>
+</svg>
